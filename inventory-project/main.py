@@ -1,11 +1,25 @@
-product = "Appel"
+product = "appels"
 aantal = 7
 prijs = 0.75
 
-product = "Banaan"
+product = "bananen"
 aantal = 5
 prijs = 0.90
 
-product = "Peer"
+product = "peren"
 aantal = 3
 prijs = 1.20
+
+aantal = int(input("Hoeveel producten? "))
+product = input("Wat is het product? ").strip()
+print(f"Je hebt {aantal} {product}.")
+
+aantal = int (input("Aantal: "))
+if aantal < 0:
+    print("Ongeldig aantal")
+elif aantal == 0:
+    print("Uitverkocht")
+elif aantal < 5:
+    print("Bijna op")
+else:
+    print("Op voorraad")
