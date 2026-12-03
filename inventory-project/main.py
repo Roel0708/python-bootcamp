@@ -23,3 +23,12 @@ elif aantal < 5:
     print("Bijna op")
 else:
     print("Op voorraad")
+
+while True:
+    keuze = input("Wat wilt u doen? ")
+    if keuze == "0":
+        break
+    elif keuze == "1":
+        print("producten tonen")
+    elif keuze == "2":
+        print("product toevoegen")
