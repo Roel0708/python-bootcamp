@@ -4,8 +4,8 @@
 - [x] Module 03
 - [x] Module 04
 - [x] Module 05
-- [ ] Module 06
-- [ ] Module 07
+- [x] Module 06
+- [x] Module 07
 - [ ] Module 08
 - [ ] Module 09
 - [ ] Module 10

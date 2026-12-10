@@ -1,3 +1,6 @@
+for nummer in range(1, 6):
+    print(nummer)
+
 while True:
     keuze = input("Maak uw keuze: ")
     

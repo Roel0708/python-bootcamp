@@ -1,14 +1,8 @@
-product = "appels"
-aantal = 7
-prijs = 0.75
-
-product = "bananen"
-aantal = 5
-prijs = 0.90
-
-product = "peren"
-aantal = 3
-prijs = 1.20
+producten = [{"naam": "Appels", "aantal": 7, "prijs": 0.75}]
+producten.append({"naam": "Bananen", "aantal": 5, "prijs": 0.90})
+producten.append({"naam": "Peren", "aantal": 3, "prijs": 1.20})
+producten.append({"naam": "Avocado's", "aantal": 12, "prijs": 2.50})
+producten.append({"naam": "Druiven", "aantal": 26, "prijs": 0.30})
 
 aantal = int(input("Hoeveel producten? "))
 product = input("Wat is het product? ").strip()
@@ -29,6 +23,9 @@ while True:
     if keuze == "0":
         break
     elif keuze == "1":
-        print("producten tonen")
+        print("Producten tonen")
+        for p in producten:
+            print(p["naam"], p["aantal"])
+        print("Totaal:", sum(p["aantal"] for p in producten))
     elif keuze == "2":
-        print("product toevoegen")
+        print("Product toevoegen")
