@@ -6,7 +6,7 @@
 - [x] Module 05
 - [x] Module 06
 - [x] Module 07
-- [ ] Module 08
+- [x] Module 08
 - [ ] Module 09
 - [ ] Module 10
 - [ ] Module 11
