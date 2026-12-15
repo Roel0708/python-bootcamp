@@ -27,7 +27,7 @@ def controleer_voorraad(aantal):
 def toon_producten(producten):
     print("Producten tonen")
     for p in producten:
-        print(p["naam"], p["aantal"])
+        print(f'{p["naam"]} - {p["aantal"]} stuks à €{p["prijs"]:.2f}')
     print("Totaal:", totaal_aantal(producten))
 
 def vraag_aantal():
@@ -78,10 +78,3 @@ def voeg_product_toe(producten):
 
 # Productenlijst
 
-producten = [
-    {"naam": "Appels", "aantal": 7, "prijs": 0.75},
-    {"naam": "Bananen", "aantal": 5, "prijs": 0.90},
-    {"naam": "Peren", "aantal": 3, "prijs": 1.20},
-    {"naam": "Perziken", "aantal": 12, "prijs": 2.40},
-    {"naam": "Druiven", "aantal": 31, "prijs": 0.30}
-]    
