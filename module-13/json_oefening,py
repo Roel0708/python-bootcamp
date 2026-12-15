@@ -1,0 +1,6 @@
+import json
+
+producten = [{"naam": "Fiets", "aantal": 3}, {"naam": "Deurbel", "aantal": 17}]
+with open("producten.json", "w", encoding="utf-8") as bestand:
+    json.dump(producten, bestand, indent=2, ensure_ascii=False)
+
