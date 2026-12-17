@@ -1,5 +1,10 @@
-from inventory import controleer_voorraad, toon_producten, voeg_product_toe, vraag_productnaam, vraag_aantal
-from storage import laad_producten, bewaar_producten
+from inventory import (
+    toon_producten,
+    voeg_product_toe,
+    vraag_aantal,
+    vraag_productnaam,
+)
+from storage import bewaar_producten, laad_producten
 
 # Menufunctie
 

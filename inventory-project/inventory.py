@@ -1,10 +1,7 @@
 # Voorraadfuncties
 
 def is_bijna_op(aantal):
-    if aantal >= 1 and aantal <= 4:
-        return True
-    else:
-        return False
+    return aantal >= 1 and aantal <= 4
 
 def totaal_aantal(producten):
     totaal = 0
@@ -66,12 +63,14 @@ def voeg_product_toe(producten):
     naam = vraag_productnaam()
     aantal = vraag_aantal()
     prijs = vraag_prijs()
+    maak_product(producten, naam, aantal, prijs)
 
+    print(f"{naam} is toegevoegd.")
+
+def maak_product(producten, naam, aantal, prijs):
     nieuw_product = Product(naam, aantal, prijs)
 
     producten.append(nieuw_product)
-
-    print(f"{naam} is toegevoegd.")
 
 #Producten
 

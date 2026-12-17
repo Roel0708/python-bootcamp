@@ -1,6 +1,8 @@
 import json
 import sys
+
 from inventory import Product
+
 
 def laad_producten():
     try: 

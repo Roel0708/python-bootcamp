@@ -1,0 +1,47 @@
+[
+  {
+    "naam": "Appels",
+    "aantal": 7,
+    "prijs": 0.75
+  },
+  {
+    "naam": "Bananen",
+    "aantal": 5,
+    "prijs": 0.9
+  },
+  {
+    "naam": "Peren",
+    "aantal": 3,
+    "prijs": 1.2
+  },
+  {
+    "naam": "Perziken",
+    "aantal": 12,
+    "prijs": 2.4
+  },
+  {
+    "naam": "Druiven",
+    "aantal": 31,
+    "prijs": 0.3
+  },
+  {
+    "naam": "Autobanden",
+    "aantal": 4,
+    "prijs": 69.75
+  },
+  {
+    "naam": "Wattenstaafjes",
+    "aantal": 459,
+    "prijs": 0.04
+  },
+  {
+    "naam": "Kerstboom",
+    "aantal": 37,
+    "prijs": 112.0
+  },
+  {
+    "naam": "Ballen",
+    "aantal": 69,
+    "prijs": 4.2
+  }
+]
