@@ -7,22 +7,22 @@
   {
     "naam": "Bananen",
     "aantal": 5,
-    "prijs": 0.90
+    "prijs": 0.9
   },
   {
     "naam": "Peren",
     "aantal": 3,
-    "prijs": 1.20
+    "prijs": 1.2
   },
   {
     "naam": "Perziken",
     "aantal": 12,
-    "prijs": 2.40
+    "prijs": 2.4
   },
   {
     "naam": "Druiven",
     "aantal": 31,
-    "prijs": 0.30
+    "prijs": 0.3
   },
   {
     "naam": "Autobanden",
@@ -33,5 +33,10 @@
     "naam": "Wattenstaafjes",
     "aantal": 459,
     "prijs": 0.04
+  },
+  {
+    "naam": "Kerstboom",
+    "aantal": 37,
+    "prijs": 112.0
   }
 ]

@@ -10,8 +10,7 @@ def totaal_aantal(producten):
     totaal = 0
 
     for p in producten:
-        totaal += p["aantal"]
-
+        totaal += p.aantal
     return totaal
 
 def controleer_voorraad(aantal):
@@ -27,19 +26,8 @@ def controleer_voorraad(aantal):
 def toon_producten(producten):
     print("Producten tonen")
     for p in producten:
-        print(f'{p["naam"]} - {p["aantal"]} stuks à €{p["prijs"]:.2f}')
+        print(p.beschrijving())
     print("Totaal:", totaal_aantal(producten))
-
-def vraag_aantal():
-    while True:
-        try:
-            aantal = int(input("Hoeveel producten? "))
-            if aantal < 0:
-                print("Aantal mag niet negatief zijn.")
-                continue
-            return aantal
-        except ValueError:
-            print("Voer een geheel getal in.")
 
 def vraag_productnaam():
     while True:
@@ -51,6 +39,17 @@ def vraag_productnaam():
             print("Voer een geldig product in")
             continue
         return product
+
+def vraag_aantal():
+    while True:
+        try:
+            aantal = int(input("Hoeveel producten? "))
+            if aantal < 0:
+                print("Aantal mag niet negatief zijn.")
+                continue
+            return aantal
+        except ValueError:
+            print("Voer een geheel getal in.")
 
 def vraag_prijs():
     while True:
@@ -68,13 +67,26 @@ def voeg_product_toe(producten):
     aantal = vraag_aantal()
     prijs = vraag_prijs()
 
-    producten.append({
-        "naam": naam,
-        "aantal": aantal,
-        "prijs": prijs
-    })
+    nieuw_product = Product(naam, aantal, prijs)
+
+    producten.append(nieuw_product)
 
     print(f"{naam} is toegevoegd.")
 
-# Productenlijst
+#Producten
 
+class Product:
+    def __init__(self, naam, aantal, prijs):
+        self.naam = naam
+        self.aantal = aantal
+        self.prijs = prijs
+
+    def beschrijving(self):
+        return f"{self.naam}: {self.aantal} stuks. Prijs: €{self.prijs:.2f}"
+
+    def voeg_voorraad_toe(self, toevoeging):
+        if toevoeging <= 0:
+            print(f"Ongeldig aantal voor toevoeging. Voorraad is {self.aantal}.")
+        else:
+            self.aantal += toevoeging
+            print(f"{toevoeging} stuks toegevoegd. Voorraad is nu {self.aantal}.")
